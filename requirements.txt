@@ -2,3 +2,5 @@ streamlit
 wordcloud
 requests
 matplotlib
+numpy
+pillow
